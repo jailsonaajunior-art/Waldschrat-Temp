@@ -1,4 +1,4 @@
-const VERSAO = 'v1';
+const VERSAO = 'v2';
 const ARQUIVOS = ['./', 'index.html', 'pdf-lib.min.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', e => {
